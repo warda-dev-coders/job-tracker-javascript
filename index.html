@@ -1,0 +1,54 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="top-bar">
+        <h1>Job Tracker</h1>
+        <button id="darkModeBtn">🌙 Dark Mode</button>
+      </div>
+
+      <form id="jobform">
+        <input type="text" id="company" placeholder="Company" required />
+
+        <input type="text" id="position" placeholder="Position" required />
+
+        <label>Date</label>
+        <input type="date" id="date" required />
+
+        <select id="status" required>
+          <option value="">Select Status</option>
+          <option value="applied">Applied</option>
+          <option value="interview">Interview</option>
+          <option value="rejected">Rejected</option>
+          <option value="offer">Offer</option>
+        </select>
+
+        <button type="submit">ADD JOB</button>
+      </form>
+
+      <div class="controls">
+        <select id="filterStatus">
+          <option value="all">All Status</option>
+          <option value="applied">Applied</option>
+          <option value="interview">Interview</option>
+          <option value="rejected">Rejected</option>
+          <option value="offer">Offer</option>
+        </select>
+      </div>
+
+      <h2>Job List</h2>
+
+      <div id="joblist"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
